@@ -1,0 +1,168 @@
+.cc-login-page {
+  min-height: 100vh;
+  background: #f7fafc;
+}
+
+.cc-login-intro {
+  color: #fff;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(20, 184, 166, .22), transparent 30%),
+    linear-gradient(145deg, #0b1726 0%, #102b3a 100%);
+}
+
+.cc-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -.03em;
+}
+
+.cc-brand-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  color: #fff;
+  background: #0d9488;
+}
+
+.cc-intro-copy {
+  max-width: 560px;
+}
+
+.cc-eyebrow {
+  color: #0d9488;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+
+.cc-intro-copy h1 {
+  margin: 18px 0;
+  font-size: clamp(2.8rem, 4.3vw, 4.3rem);
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -.045em;
+}
+
+.cc-intro-copy p {
+  max-width: 440px;
+  color: #b8c7d2;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.cc-intro-points {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-top: 30px;
+  color: #d5e3e8;
+  font-size: .95rem;
+}
+
+.cc-intro-points span,
+.cc-login-footer {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.cc-intro-points svg,
+.cc-login-footer svg {
+  color: #0d9488;
+  flex-shrink: 0;
+}
+
+.cc-copyright {
+  margin: 0;
+  color: #8094a3;
+  font-size: .82rem;
+}
+
+.cc-login-card {
+  max-width: 450px;
+  padding: 12px 0;
+}
+
+.cc-login-title {
+  color: #142333;
+  font-size: clamp(1.8rem, 3vw, 2.25rem);
+  font-weight: 750;
+  letter-spacing: -.04em;
+}
+
+.cc-input {
+  min-height: 54px;
+  border-color: #dce5eb;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.cc-input:focus {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 .22rem rgba(13, 148, 136, .13);
+}
+
+.input-group .cc-input {
+  border-radius: 10px 0 0 10px;
+}
+
+.cc-password-toggle {
+  border-color: #dce5eb;
+  border-radius: 0 10px 10px 0;
+  background: #fff;
+}
+
+.cc-login-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  background: #0d9488;
+  font-weight: 700;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.cc-login-button:hover,
+.cc-login-button:focus {
+  color: #fff;
+  background: #0f766e;
+}
+
+.cc-login-button:active {
+  transform: translateY(1px);
+}
+
+.cc-login-button:disabled {
+  color: #fff;
+  background: #6baea8;
+}
+
+.cc-login-footer {
+  justify-content: center;
+  color: #83909b;
+  font-size: .82rem;
+}
+
+@media (max-width: 991.98px) {
+  .cc-login-page {
+    background: #fff;
+  }
+
+  .cc-login-card {
+    max-width: 460px;
+  }
+
+  .cc-mobile-brand {
+    color: #142333;
+  }
+}
